@@ -43,3 +43,5 @@ Thumbs.db
 !test_images/*
 !src/resources/
 !src/resources/*
+!docs/
+!docs/*
