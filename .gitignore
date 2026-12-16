@@ -37,3 +37,7 @@ Thumbs.db
 *.jpeg
 *.png
 *.bmp
+
+# But include README images
+!docs/
+!docs/*

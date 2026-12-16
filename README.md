@@ -4,6 +4,8 @@ Cell marker quantification tool for immunohistochemistry analysis.
 
 kiQuant provides a simple interface for manually counting positive and negative cell markers on microscopy images, with automatic calculation of proliferation indices.
 
+![kiQuant screenshot](docs/screenshot.png)
+
 ## Features
 
 - **Marker Annotation**: Click to place positive (green) or negative (red) markers
